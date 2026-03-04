@@ -1,4 +1,4 @@
-# Brett Hileman
+# Hi I'm Brett 👋
 
 **Full-stack product builder** — I take problems from discovery through working code.
 
